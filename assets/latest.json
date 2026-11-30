@@ -1,0 +1,11 @@
+{
+  "version": "0.2.13",
+  "notes": "Release v0.2.13",
+  "pub_date": "2026-11-30T10:31:39.795Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUHhhMmlaWlN5T011bEU1a2JJSjI0MjB6ME84NzFocFJYd2FtR1lSVzJBaTFGaTdaN3o0dG5KVEJhVEc0b1BjZUdib0UxemEvLzlrUGljSVg3NWoyRldXam91dklmd0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM0Njk5CWZpbGU6Q0dWIOyijOyEnSDslYzrpqzrr7hfMC4yLjEzX3g2NC1zZXR1cC5leGUKZWZuTzRvcGpObS9rMzdkcVZOeUNtQ1FHSXA3dmJaYWFnditUczE2SXdTYXowTWd3RS9xUEVTejdXSWl3aEYrTFU4MWlOVjdwWmtFZkNCczFlOU8wREE9PQo=",
+      "url": "https://github.com/asheept/cgv-seat-alarm-releases/releases/download/v0.2.13/cgv-seat-alarm-0.2.13-setup.exe"
+    }
+  }
+}

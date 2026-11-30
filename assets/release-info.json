@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "repository": "asheept/cgv-seat-alarm-releases",
+  "tag": "v0.2.13",
+  "version": "0.2.13",
+  "installer": "cgv-seat-alarm-0.2.13-setup.exe",
+  "updater": "cgv-seat-alarm-0.2.13-setup.exe",
+  "signature": "cgv-seat-alarm-0.2.13-setup.exe.sig",
+  "files": {
+    "cgv-seat-alarm-0.2.13-setup.exe": "b04d26e72e39f84fc73d3febe948ff1ce73b6aa825f20ad0f9d7e134050fa9e2",
+    "cgv-seat-alarm-0.2.13-setup.exe.sig": "b999f815609dd8f9eb43ed2074a1310f45018ae516ba0612ed21c1f649aef73f",
+    "latest.json": "19e67c10eab7b80dfa34e9a13ed9a1a9ad644e6d6e740fc67f38697ef23367d5",
+    "release-notes.md": "aba09d8e1c83faeb4835c3a4e6d74953bd535d11ce7b72d91eb9d9e4a62d26be"
+  }
+}
