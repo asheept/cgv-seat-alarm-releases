@@ -1,0 +1,5 @@
+2be691c4a673cd8d608009d573c2b82f81a0706d15dee5c82a1b375f30c3410c  cgv-seat-alarm-0.2.29-setup.exe
+d2f4a1e769cd069f4e70edf4ab93ac0a0bda83aa515ffc689c33003ea4c69ae3  cgv-seat-alarm-0.2.29-setup.exe.sig
+62ff5f7664e725eaa6febe3a53ccbf016f96f78e6e56bbdfb7d78c31b2f3b9fb  latest.json
+ed0e04545e51a46276a1768d7dd94aa0fdde75ccf96de5e4bb92dc2d1e22d458  release-notes.md
+77bb43e0d3672c24cfaa9c6989c925e206d6771c4fd9619055868de34720dc4b  release-info.json
